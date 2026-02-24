@@ -1,0 +1,5 @@
+dlt[duckdb]>=1.22.0
+ibis-framework[duckdb]
+marimo
+pandas
+plotly
